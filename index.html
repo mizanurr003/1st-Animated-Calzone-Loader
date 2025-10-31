@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=G2RpdxY38VMdduyPCZEvMPRYPEY17Pr1zo6ioAeKJGYT5FrZPbE_yIRv7buThQI6rV-ZblUKd9ty3y1c7MQ6TuBdOfnqXBe_qDtGiFfTuuU" charset="UTF-8"></script>
+    <link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9yZWFkZHkubGluay9zaGFyZS9iMjJiMjY5YmRiODgxNjI1MzM0OTE1Zjg0YmUyODA3ZQ" />
+    <script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D.P. Dough - Loading</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#E31E24',
+                        secondary: '#C41E3A'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(135deg, #E31E24 0%, #C41E3A 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            overflow: hidden;
+        }
+
+        .delivery-animation {
+            position: relative;
+            width: 220px;
+            height: 140px;
+            animation: driveAcross 3s ease-in-out infinite;
+        }
+
+        @keyframes driveAcross {
+            0% {
+                transform: translateX(-150px);
+            }
+            100% {
+                transform: translateX(calc(100vw + 150px));
+            }
+        }
+
+        .loading-text {
+            color: white;
+            font-family: 'Arial', sans-serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 2.5rem;
+            text-align: center;
+            animation: pulse 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 0.7;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        .dots {
+            animation: dotsPulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes dotsPulse {
+            0%,
+            20% {
+                opacity: 0;
+            }
+            40% {
+                opacity: 1;
+            }
+            60% {
+                opacity: 0;
+            }
+            80%,
+            100% {
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .delivery-animation {
+                width: 180px;
+                height: 110px;
+            }
+            .loading-text {
+                font-size: 1.25rem;
+                margin-top: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .delivery-animation {
+                width: 150px;
+                height: 90px;
+            }
+            .loading-text {
+                font-size: 1.125rem;
+                margin-top: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="delivery-animation">
+            <svg viewBox="0 0 220 140" xmlns="http://www.w3.org/2000/svg">
+                <!-- Car Body -->
+                <ellipse cx="110" cy="95" rx="85" ry="28" fill="#FFFFFF" stroke="#000" stroke-width="2.5"/>
+                
+                <!-- Car Windows -->
+                <path d="M45 78 Q55 60 85 60 L135 60 Q165 60 175 78 Z" fill="#87CEEB" stroke="#000" stroke-width="2"/>
+                
+                <!-- Car Door Handle -->
+                <circle cx="155" cy="85" r="3" fill="#333"/>
+                
+                <!-- Car Door Line -->
+                <line x1="110" y1="65" x2="110" y2="95" stroke="#000" stroke-width="2"/>
+                
+                <!-- Front Bumper -->
+                <ellipse cx="195" cy="95" rx="8" ry="15" fill="#E5E5E5" stroke="#000" stroke-width="2"/>
+                
+                <!-- Back Bumper -->
+                <ellipse cx="25" cy="95" rx="8" ry="15" fill="#E5E5E5" stroke="#000" stroke-width="2"/>
+                
+                <!-- Wheels -->
+                <circle cx="70" cy="115" r="18" fill="#333" stroke="#000" stroke-width="2"/>
+                <circle cx="150" cy="115" r="18" fill="#333" stroke="#000" stroke-width="2"/>
+                <circle cx="70" cy="115" r="10" fill="#666"/>
+                <circle cx="150" cy="115" r="10" fill="#666"/>
+                <circle cx="70" cy="115" r="4" fill="#999"/>
+                <circle cx="150" cy="115" r="4" fill="#999"/>
+                
+                <!-- D.P. Dough Logo Circle on Car Side -->
+                <circle cx="110" cy="85" r="22" fill="#E31E24" stroke="#000" stroke-width="2"/>
+                <circle cx="110" cy="85" r="18" fill="#FFFFFF"/>
+                
+                <!-- Mascot Chef Hat -->
+                <ellipse cx="90" cy="45" rx="16" ry="12" fill="#FFFFFF" stroke="#000" stroke-width="2"/>
+                <rect x="84" y="38" width="12" height="10" fill="#FFFFFF" stroke="#000" stroke-width="2"/>
+                <circle cx="88" cy="42" r="2" fill="#E31E24"/>
+                
+                <!-- Mascot Head -->
+                <circle cx="90" cy="58" r="14" fill="#FFDBAC" stroke="#000" stroke-width="2"/>
+                
+                <!-- Mascot Eyes -->
+                <circle cx="84" cy="54" r="2.5" fill="#000"/>
+                <circle cx="96" cy="54" r="2.5" fill="#000"/>
+                <circle cx="85" cy="53" r="0.8" fill="#FFF"/>
+                <circle cx="97" cy="53" r="0.8" fill="#FFF"/>
+                
+                <!-- Mascot Smile -->
+                <path d="M84 62 Q90 68 96 62" stroke="#000" stroke-width="2" fill="none"/>
+                
+                <!-- Mascot Body -->
+                <ellipse cx="90" cy="78" rx="12" ry="8" fill="#FFFFFF" stroke="#000" stroke-width="2"/>
+                
+                <!-- Mascot Arms (driving position) -->
+                <ellipse cx="78" cy="72" rx="4" ry="8" fill="#FFDBAC" stroke="#000" stroke-width="1.5" transform="rotate(-20 78 72)"/>
+                <ellipse cx="102" cy="72" rx="4" ry="8" fill="#FFDBAC" stroke="#000" stroke-width="1.5" transform="rotate(20 102 72)"/>
+                
+                <!-- Steering Wheel -->
+                <circle cx="90" cy="78" r="10" fill="none" stroke="#333" stroke-width="3"/>
+                <circle cx="90" cy="78" r="2" fill="#333"/>
+                
+                <!-- Speed Lines (Motion Effect) -->
+                <g opacity="0.7">
+                    <line x1="8" y1="65" x2="35" y2="65" stroke="#FFF" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="12" y1="80" x2="40" y2="80" stroke="#FFF" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="5" y1="95" x2="30" y2="95" stroke="#FFF" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="10" y1="110" x2="35" y2="110" stroke="#FFF" stroke-width="2" stroke-linecap="round"/>
+                </g>
+                
+                <!-- Brand Text on Logo -->
+                <text x="110" y="82" text-anchor="middle" font-family="Arial" font-size="6" font-weight="bold" fill="#E31E24">D.P.</text>
+                <text x="110" y="90" text-anchor="middle" font-family="Arial" font-size="6" font-weight="bold" fill="#E31E24">DOUGH</text>
+                
+                <!-- Car License Plate -->
+                <rect x="160" y="105" width="25" height="8" fill="#FFFFFF" stroke="#000" stroke-width="1"/>
+                <text x="172.5" y="111" text-anchor="middle" font-family="Arial" font-size="4" font-weight="bold" fill="#000">CALZONE</text>
+            </svg>
+        </div>
+
+        <div class="loading-text">
+            Delivering Fresh Calzones<span class="dots">...</span>
+        </div>
+
+        <div class="mt-4 text-white text-sm opacity-80">
+            The Original Calzone Company
+        </div>
+    </div>
+
+    <script id="loading-controller">
+        function hideLoadingScreen() {
+            const loadingScreen = document.getElementById('loadingScreen');
+            if (loadingScreen) {
+                loadingScreen.style.opacity = '0';
+                loadingScreen.style.transition = 'opacity 0.5s ease-out';
+
+                setTimeout(() => {
+                    loadingScreen.style.display = 'none';
+                }, 500);
+            }
+        }
+
+        setTimeout(() => {
+            hideLoadingScreen();
+        }, 8000);
+
+        window.addEventListener('load', () => {
+            setTimeout(hideLoadingScreen,1000);
+        });
+    </script>
+</body>
+
+</html>
